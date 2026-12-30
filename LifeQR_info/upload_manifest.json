@@ -1,0 +1,13 @@
+{
+	"packageName":"LifeQR",
+	"files":[
+		"LifeQR.wl"
+	],
+	"directories":[
+		"LifeQR_info"
+	],
+	"excludePatterns":[
+		"LifeQR_info/history/",
+		"LifeQR_info/references/"
+	]
+}
